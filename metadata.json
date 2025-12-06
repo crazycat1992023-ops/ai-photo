@@ -1,0 +1,7 @@
+{
+  "name": "AI Photo Magic",
+  "description": "Transform your photos into professional portraits or global travel snaps using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
